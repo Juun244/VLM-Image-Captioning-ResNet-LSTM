@@ -1,0 +1,33 @@
+=======================================================
+성능지표 계산 (compute_metrics.py):
+=======================================================
+
+1) compute_metrics.py 파일 열기 -> 3개의 파일 경로 수정:
+reference_csv = "C:/Temp/data/student_data/metrics/results/reference.csv" 
+generated_csv = "C:/Temp/data/student_data/metrics/results/generated.csv" 
+output_file = "C:/Temp/data/student_data/metrics/results/metrics.txt" 
+
+2) 성능 지표 확인하기 환경 설정 (O.S: windows, Anaconda 설치되었다고 가정):
+conda create -n vlm_metric python=3.10 -y
+conda activate vlm_metric
+
+3) 필요한 라이브러리 설치:
+pip install pandas 
+pip install nltk 
+pip install git+https://github.com/salaniz/pycocoevalcap  
+
+4) compute_metrics.py 파일이 있는 폴더로 이동
+cd C:\Temp\data\student_data\metrics
+
+5) script 실행:
+python compute_metrics.py
+
+6) 생성된 metrics.txt 파일 내용 확인:
+BLEU-4: 0.5137
+METEOR: 0.6857
+CIDEr-D: 4.8587
+
+7) 성능지표 범위:
+BLEU-4: 0 ~ 1
+METEOR: 0 ~ 1
+CIDEr-D: 0 ~ 1.5 (일반 범위) or 3-7 (예시처럼 데이터셋 너무 작은 경우: 3-7)
