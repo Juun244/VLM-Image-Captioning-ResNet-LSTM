@@ -61,8 +61,8 @@ def compute_cider_d(ref_caps, gen_caps):
 def main():
    
     reference_csv = "d:/VLM/data/VAL/val.csv" # reference 캡션 파일 (학습데이터에 미포함)
-    generated_csv = "d:/VLM/generated.csv" # VLM 학습 후 테스트 이미지 (3,000장)에 대한 생성된 캡션 
-    output_file = "d:/VLM/metrics/results/metrics.txt" # VLM에 대한 성능지표 출력 파일
+    generated_csv = "d:/VLM/generated_transformer.csv" # VLM 학습 후 테스트 이미지 (3,000장)에 대한 생성된 캡션 
+    output_file = "d:/VLM/metrics/results/metrics_transformer.txt" # VLM에 대한 성능지표 출력 파일
 
     ref_caps = load_csv(reference_csv)
     gen_caps = load_csv(generated_csv)
